@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/ParkingLot/">
+    <Project Path="src/ParkingLot/ParkingLot.Console/ParkingLot.Console.csproj" />
+    <Project Path="src/ParkingLot/ParkingLot.Domain/ParkingLot.Domain.csproj" />
+  </Folder>
+</Solution>

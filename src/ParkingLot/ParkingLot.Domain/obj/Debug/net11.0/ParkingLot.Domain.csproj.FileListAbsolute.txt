@@ -1,0 +1,12 @@
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\bin\Debug\net11.0\ParkingLot.Domain.deps.json
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\bin\Debug\net11.0\ParkingLot.Domain.dll
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\bin\Debug\net11.0\ParkingLot.Domain.pdb
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ParkingLot.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ParkingLot.Domain.AssemblyInfoInputs.cache
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ParkingLot.Domain.AssemblyInfo.cs
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ParkingLot.Domain.csproj.CoreCompileInputs.cache
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ParkingLot.Domain.dll
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\refint\ParkingLot.Domain.dll
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ParkingLot.Domain.pdb
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ref\ParkingLot.Domain.dll
+D:\learning\lld-masterclass\src\ParkingLot\ParkingLot.Domain\obj\Debug\net11.0\ParkingL.3CAED964.Up2Date
